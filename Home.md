@@ -16,4 +16,5 @@
 
 * [[간단한 Akka 정리]]
 
-# Hbase, OpenTSDB
+## Hbase, OpenTSDB
+* [[HBase, OpenTSDB 설치]]
