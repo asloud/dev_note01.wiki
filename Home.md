@@ -14,5 +14,6 @@
 
 ## Akka
 
+* [[간단한 Akka 정리]]
 
 # Hbase, OpenTSDB
