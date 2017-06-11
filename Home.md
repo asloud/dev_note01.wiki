@@ -1,17 +1,18 @@
-# Java
+## Java
 
-# Python
+## Python
 
-# Redis
+## Redis
 * [[01. Redis 설치]]
 * [[02. Redis 설치 - Cluster]]
 * [[03. Jedis 예제 정리]]
 * [[04. lettuce 예제 정리]]
 
-# Apache Kafka
+## Apache Kafka
+* [[Kafka 정리]]
+* [[설정 TIP]]
 
-
-# Akka
+## Akka
 
 
 # Hbase, OpenTSDB
