@@ -1,6 +1,6 @@
 ## Java
 * [[Java7의 7가지 언어적 기능 개선]]
-* [[Java Generic 단점 지우개기능]]
+* [[Java Generic 단점 : 지우개기능]]
 
 ## Python
 
