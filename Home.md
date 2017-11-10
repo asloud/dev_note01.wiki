@@ -2,7 +2,13 @@
 * [[Java7의 7가지 언어적 기능 개선]]
 * [[Java Generic 단점 : 지우개기능]]
 
-## Python
+## JAVA8
+* [[JAVA8 Interface : STATIC METHOD]]
+* [[JAVA8 람다]]
+* [[JAVA8 메소드 참조, 생성자 참조]]
+
+## 동시성
+* [[00. 동시성과 병렬성]]
 
 ## Redis
 * [[01. Redis 설치]]
