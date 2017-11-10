@@ -3,7 +3,7 @@
 * [[Java Generic 단점 : 지우개기능]]
 
 ## JAVA8
-* [[JAVA8 Interface : STATIC METHOD]]
+* [[JAVA8 Interface]]
 * [[JAVA8 람다]]
 * [[JAVA8 메소드 참조, 생성자 참조]]
 
